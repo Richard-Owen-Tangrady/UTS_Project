@@ -20,8 +20,8 @@ class Kamar:
         if not str(nomor_kamar).strip() or not str(tipe_kamar).strip():
             raise ValueError("Nomor dan tipe kamar wajib diisi!")
 
-        self.__nomor_kamar = str(nomor_kamar)
-        self.__tipe_kamar = tipe_kamar
+        self.__nomor_kamar = str(nomor_kamar).strip()
+        self.__tipe_kamar = str(tipe_kamar).strip()
         self.__harga_per_malam = harga_per_malam
         self.__status = "Tersedia"
 
@@ -260,8 +260,57 @@ class ManajemenTamu:
 
         return "Data tamu berhasil diubah!"
 
+# 6. STATE PATTERN: CLASS DASAR STATUS RESERVASI
+class StatusReservasi:
+    nama = ""
 
-# 6. CLASS RESERVASI
+    def batalkan(self, reservasi):
+        raise ValueError("Reservasi tidak dapat dibatalkan!")
+
+    def izinkan_check_in(self, reservasi):
+        raise ValueError("Reservasi tidak dapat melakukan check-in!")
+
+    def mulai_check_in(self, reservasi):
+        raise ValueError("Reservasi tidak dapat melakukan check-in!")
+
+    def izinkan_pembayaran(self,  reservasi):
+        raise ValueError("Reservasi tidak dapat melakukan pembayaran!")
+
+    def selesaikan(self, reservasi):
+        raise ValueError("Reservasi tidak dapat melakukan check-out!")
+
+# 7. STATE 1: DIPESAN
+class StatusDipesan(StatusReservasi):
+    nama = "Dipesan"
+
+    def batalkan(self, reservasi):
+        reservasi.set_status(StatusDibatalkan())
+
+    def izinkan_check_in(self, reservasi):
+        pass
+
+    def mulai_check_in(self, reservasi):
+        reservasi.set_status(StatusCheckIn())
+
+# 8. STATE 2: CHECK IN
+class StatusCheckIn(StatusReservasi):
+    nama = "Check-in"
+
+    def izinkan_pembayaran(self, reservasi):
+        pass
+
+    def selesaikan(self, reservasi):
+        reservasi.set_status(StatusSelesai())
+
+# 9. STATE 3: SELESAI
+class StatusSelesai(StatusReservasi):
+    nama = "Selesai"
+
+# 10. STATE 4: DIBATALKAN
+class StatusDibatalkan(StatusReservasi):
+    nama = "Dibatalkan"
+
+# 11. CLASS RESERVASI
 class Reservasi:
     def __init__(self, id_reservasi, tamu, kamar, check_in, check_out):
         self.__id_reservasi = id_reservasi
@@ -269,7 +318,7 @@ class Reservasi:
         self.__kamar = kamar
         self.__check_in = check_in
         self.__check_out = check_out
-        self.__status = "Dipesan"
+        self.__status = StatusDipesan()
 
     def get_id_reservasi(self):
         return self.__id_reservasi
@@ -287,12 +336,28 @@ class Reservasi:
         return self.__check_out
 
     def get_status(self):
-        return self.__status
+        return self.__status.nama
 
     def set_status(self, status_baru):
-        if status_baru not in ["Dipesan", "Check-in", "Selesai", "Dibatalkan"]:
+        if not isinstance(status_baru, StatusReservasi):
             raise ValueError("Status reservasi tidak valid!")
+
         self.__status = status_baru
+
+    def batalkan(self):
+        self.__status.batalkan(self)
+
+    def izinkan_check_in(self):
+        self.__status.izinkan_check_in(self)
+
+    def mulai_check_in(self):
+        self.__status.mulai_check_in(self)
+
+    def izinkan_pembayaran(self):
+        self.__status.izinkan_pembayaran(self)
+
+    def selesaikan(self):
+        self.__status.selesaikan(self)
 
     def hitung_durasi(self):
         durasi = self.__check_out - self.__check_in
@@ -313,9 +378,8 @@ class Reservasi:
             f"Check-out: {self.__check_out}\n"
             f"Durasi: {self.hitung_durasi()} malam\n"
             f"Total Harga: Rp{self.hitung_total_harga()}\n"
-            f"Status: {self.__status}"
+            f"Status: {self.get_status()}"
         )
-
 
 # 7. ABSTRACT CLASS PEMBAYARAN
 class Pembayaran(ABC):
@@ -508,10 +572,7 @@ class ManajemenReservasi:
         if reservasi is None:
             raise ReservasiTidakDitemukanError("Reservasi tidak ditemukan!")
 
-        if reservasi.get_status() != "Dipesan":
-            raise ValueError("Hanya reservasi berstatus Dipesan yang dapat dibatalkan!")
-
-        reservasi.set_status("Dibatalkan")
+        reservasi.batalkan()
 
         return "Reservasi berhasil dibatalkan!"
 
@@ -521,12 +582,13 @@ class ManajemenReservasi:
         if reservasi is None:
             raise ReservasiTidakDitemukanError("Reservasi tidak ditemukan!")
 
-        if reservasi.get_status() != "Dipesan":
-            raise ValueError("Reservasi tidak dapat diproses untuk check-in!")
+        reservasi.izinkan_check_in()
 
         hari_ini = self.__tanggal_sistem
+
         if hari_ini < reservasi.get_check_in():
             raise ValueError("Check-in belum dapat dilakukan sebelum tanggal reservasi!")
+
         if hari_ini >= reservasi.get_check_out():
             raise ValueError("Masa reservasi telah berakhir sehingga check-in tidak dapat dilakukan!")
 
@@ -535,8 +597,8 @@ class ManajemenReservasi:
         if kamar.get_status() != "Tersedia":
             raise ValueError("Kamar sedang tidak tersedia untuk check-in!")
 
+        reservasi.mulai_check_in()
         kamar.set_status("Terisi")
-        reservasi.set_status("Check-in")
 
         return "Check-in berhasil!"
 
@@ -546,9 +608,9 @@ class ManajemenReservasi:
         if reservasi is None:
             raise ReservasiTidakDitemukanError("Reservasi tidak ditemukan!")
 
-        if reservasi.get_status() != "Check-in":
-            raise ValueError("Pembayaran hanya dapat dilakukan setelah check-in!")
-        if self.__tanggal_sistem < reservasi.get_check_out():
+        reservasi.izinkan_pembayaran()
+
+        if self.__tanggal_sistem != reservasi.get_check_out():
             raise ValueError("Pembayaran dilakukan pada tanggal check-out!")
 
         for pembayaran in self.__daftar_pembayaran:
@@ -582,9 +644,6 @@ class ManajemenReservasi:
         if reservasi is None:
             raise ReservasiTidakDitemukanError("Reservasi tidak ditemukan!")
 
-        if reservasi.get_status() != "Check-in":
-            raise ValueError("Tamu belum melakukan check-in!")
-
         if self.__tanggal_sistem < reservasi.get_check_out():
             raise ValueError("Check-out belum dapat dilakukan sebelum tanggal check-out!")
 
@@ -599,8 +658,8 @@ class ManajemenReservasi:
         if not sudah_bayar:
             raise ValueError("Tamu harus menyelesaikan pembayaran terlebih dahulu!")
 
+        reservasi.selesaikan()
         reservasi.get_kamar().set_status("Tersedia")
-        reservasi.set_status("Selesai")
 
         return "Check-out berhasil!"
 
