@@ -799,9 +799,7 @@ def main():
 
                 print(pembayaran.get_info())
 
-                if metode == "Tunai":
-                    print(f"Kembalian: Rp{hasil}")
-                else:
+                if metode == "Transfer":
                     print(hasil)
 
             elif pilihan == "14":
