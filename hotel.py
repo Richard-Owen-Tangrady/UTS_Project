@@ -310,7 +310,43 @@ class StatusSelesai(StatusReservasi):
 class StatusDibatalkan(StatusReservasi):
     nama = "Dibatalkan"
 
-# 11. CLASS RESERVASI
+# OBSERVER PATTERN: INTERFACE OBSERVER RESERVASI
+class ObserverReservasi(ABC):
+    @abstractmethod
+    def update(self, reservasi, status_lama, status_baru):
+        pass
+
+# OBSERVER 1: MENYESUAIKAN STATUS KAMAR
+class KamarObserver(ObserverReservasi):
+    def update(self, reservasi, status_lama, status_baru):
+        kamar = reservasi.get_kamar()
+
+        if status_baru == "Check-in":
+            kamar.set_status("Terisi")
+        elif status_baru == "Selesai":
+            kamar.set_status("Tersedia")
+
+# OBSERVER 2: MENCATAT RIWAYAT AKTIVITAS
+class RiwayatAktivitas(ObserverReservasi):
+    def __init__(self, manajemen_reservasi):
+        self.__manajemen_reservasi = manajemen_reservasi
+        self.__daftar_riwayat = []
+
+    def update(self, reservasi, status_lama, status_baru):
+        tanggal = self.__manajemen_reservasi.get_tanggal_sistem()
+        self.__daftar_riwayat.append(
+            f"[{tanggal}] {reservasi.get_id_reservasi()} "
+            f"(Kamar {reservasi.get_kamar().get_nomor_kamar()}): "
+            f"{status_lama} -> {status_baru}"
+        )
+
+    def tampilkan_riwayat(self):
+        if not self.__daftar_riwayat:
+            return "Belum ada riwayat aktivitas!"
+
+        return "\n".join(self.__daftar_riwayat)
+
+# 11. CLASS RESERVASI (SUBJECT PADA OBSERVER PATTERN)
 class Reservasi:
     def __init__(self, id_reservasi, tamu, kamar, check_in, check_out):
         self.__id_reservasi = id_reservasi
@@ -319,6 +355,22 @@ class Reservasi:
         self.__check_in = check_in
         self.__check_out = check_out
         self.__status = StatusDipesan()
+        self.__daftar_observer = []
+
+    def attach(self, observer):
+        if not isinstance(observer, ObserverReservasi):
+            raise ValueError("Observer tidak valid!")
+
+        if observer not in self.__daftar_observer:
+            self.__daftar_observer.append(observer)
+
+    def detach(self, observer):
+        if observer in self.__daftar_observer:
+            self.__daftar_observer.remove(observer)
+
+    def notify(self, status_lama):
+        for observer in self.__daftar_observer:
+            observer.update(self, status_lama, self.get_status())
 
     def get_id_reservasi(self):
         return self.__id_reservasi
@@ -342,7 +394,9 @@ class Reservasi:
         if not isinstance(status_baru, StatusReservasi):
             raise ValueError("Status reservasi tidak valid!")
 
+        status_lama = self.__status.nama
         self.__status = status_baru
+        self.notify(status_lama)
 
     def batalkan(self):
         self.__status.batalkan(self)
@@ -469,6 +523,9 @@ class ManajemenReservasi:
 
         self.__tanggal_sistem = date.today()
 
+        self.__kamar_observer = KamarObserver()
+        self.__riwayat_aktivitas = RiwayatAktivitas(self)
+
     def get_tanggal_sistem(self):
         return self.__tanggal_sistem
 
@@ -560,6 +617,8 @@ class ManajemenReservasi:
         id_reservasi = f"R{self.__nomor_reservasi:03d}"
 
         reservasi = Reservasi(id_reservasi, tamu, kamar, check_in, check_out)
+        reservasi.attach(self.__kamar_observer)
+        reservasi.attach(self.__riwayat_aktivitas)
 
         self.__daftar_reservasi.append(reservasi)
         self.__nomor_reservasi += 1
@@ -598,8 +657,6 @@ class ManajemenReservasi:
             raise ValueError("Kamar sedang tidak tersedia untuk check-in!")
 
         reservasi.mulai_check_in()
-        kamar.set_status("Terisi")
-
         return "Check-in berhasil!"
 
     def bayar_reservasi(self, id_reservasi, metode, nominal, nama_bank=""):
@@ -659,8 +716,6 @@ class ManajemenReservasi:
             raise ValueError("Tamu harus menyelesaikan pembayaran terlebih dahulu!")
 
         reservasi.selesaikan()
-        reservasi.get_kamar().set_status("Tersedia")
-
         return "Check-out berhasil!"
 
     def tampilkan_reservasi(self):
@@ -684,6 +739,9 @@ class ManajemenReservasi:
             hasil.append(pembayaran.get_info())
 
         return "\n\n".join(hasil)
+
+    def tampilkan_riwayat_aktivitas(self):
+        return self.__riwayat_aktivitas.tampilkan_riwayat()
 
     def generator_reservasi(self):
         for reservasi in self.__daftar_reservasi:
@@ -718,6 +776,7 @@ def main():
         print("15. Tampilkan Pembayaran")
         print("\nLainnya:")
         print("16. Atur Tanggal Sistem")
+        print("17. Tampilkan Riwayat Aktivitas")
         print("0. Keluar")
 
         pilihan = input("\nPilih menu: ")
@@ -812,6 +871,9 @@ def main():
             elif pilihan == "16":
                 tanggal = input("Tanggal sistem baru (YYYY-MM-DD): ")
                 print(manajemen_reservasi.set_tanggal_sistem(tanggal))
+
+            elif pilihan == "17":
+                print("\n", manajemen_reservasi.tampilkan_riwayat_aktivitas())
 
             elif pilihan == "0":
                 print("Terima kasih telah menggunakan sistem hotel!")
