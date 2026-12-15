@@ -881,7 +881,6 @@ def main():
 
             else:
                 print("Pilihan menu tidak valid!")
-
         except (
             ValueError,
             KamarTidakDitemukanError,
