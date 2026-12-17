@@ -435,17 +435,62 @@ class Reservasi:
             f"Status: {self.get_status()}"
         )
 
-# 7. ABSTRACT CLASS PEMBAYARAN
-class Pembayaran(ABC):
-    def __init__(self, id_pembayaran, reservasi):
+# STRATEGY PATTERN: STRATEGI PEMBAYARAN
+class StrategiPembayaran(ABC):
+    @abstractmethod
+    def proses_pembayaran(self, jumlah_tagihan, nominal):
+        pass
+
+
+# STRATEGI 1: PEMBAYARAN TUNAI
+class StrategiTunai(StrategiPembayaran):
+    def proses_pembayaran(self, jumlah_tagihan, nominal):
+        if not isinstance(nominal, int) or nominal <= 0:
+            raise ValueError("Nominal pembayaran harus berupa bilangan bulat positif!")
+        if nominal < jumlah_tagihan:
+            raise ValueError("Uang pembayaran kurang!")
+
+        return nominal - jumlah_tagihan
+
+
+# STRATEGI 2: PEMBAYARAN TRANSFER
+class StrategiTransfer(StrategiPembayaran):
+    def __init__(self, nama_bank):
+        if not nama_bank.strip():
+            raise ValueError("Nama bank harus diisi!")
+        self.__nama_bank = nama_bank
+
+    def proses_pembayaran(self, jumlah_tagihan, nominal):
+        if not isinstance(nominal, int) or nominal <= 0:
+            raise ValueError("Nominal pembayaran harus berupa bilangan bulat positif!")
+        if nominal != jumlah_tagihan:
+            raise ValueError("Nominal transfer harus sesuai tagihan!")
+
+        return "Transfer berhasil diproses!"
+
+    def get_nama_bank(self):
+        return self.__nama_bank
+
+
+# CLASS PEMBAYARAN SEBAGAI CONTEXT STRATEGY PATTERN
+class Pembayaran:
+    def __init__(self, id_pembayaran, reservasi, strategi):
+        if not isinstance(strategi, StrategiPembayaran):
+            raise ValueError("Strategi pembayaran tidak valid!")
+
         self._id_pembayaran = id_pembayaran
         self._reservasi = reservasi
         self._jumlah_pembayaran = reservasi.hitung_total_harga()
         self._status_pembayaran = "Belum Lunas"
+        self.__strategi = strategi
+        self.__hasil = None
 
-    @abstractmethod
     def proses_pembayaran(self, nominal):
-        pass
+        self.__hasil = self.__strategi.proses_pembayaran(
+            self._jumlah_pembayaran, nominal
+        )
+        self._status_pembayaran = "Lunas"
+        return self.__hasil
 
     def get_reservasi(self):
         return self._reservasi
@@ -454,61 +499,20 @@ class Pembayaran(ABC):
         return self._status_pembayaran
 
     def get_info(self):
-        return (
-            f"ID Pembayaran: {self._id_pembayaran}\n"
-            f"ID Reservasi: {self._reservasi.get_id_reservasi()}\n"
-            f"Jumlah Tagihan: Rp{self._jumlah_pembayaran}\n"
+        info = (
+            f"ID Pembayaran: {self._id_pembayaran}\\n"
+            f"ID Reservasi: {self._reservasi.get_id_reservasi()}\\n"
+            f"Jumlah Tagihan: Rp{self._jumlah_pembayaran}\\n"
             f"Status Pembayaran: {self._status_pembayaran}"
         )
 
+        if isinstance(self.__strategi, StrategiTunai):
+            info += f"\\nMetode: Tunai\\nKembalian: Rp{self.__hasil}"
+        elif isinstance(self.__strategi, StrategiTransfer):
+            info += f"\\nMetode: Transfer\\nBank: {self.__strategi.get_nama_bank()}"
 
-# 8. CLASS PEMBAYARAN TUNAI
-class PembayaranTunai(Pembayaran):
-    def __init__(self, id_pembayaran, reservasi):
-        super().__init__(id_pembayaran, reservasi)
-        self.__kembalian = 0
+        return info
 
-    def proses_pembayaran(self, nominal):
-        if not isinstance(nominal, int) or nominal <= 0:
-            raise ValueError("Nominal pembayaran harus berupa bilangan bulat positif!")
-        if nominal < self._jumlah_pembayaran:
-            raise ValueError("Uang pembayaran kurang!")
-
-        self.__kembalian = nominal - self._jumlah_pembayaran
-        self._status_pembayaran = "Lunas"
-
-        return self.__kembalian
-
-    def get_info(self):
-        return (
-            super().get_info() +
-            f"\nMetode: Tunai\n"
-            f"Kembalian: Rp{self.__kembalian}"
-        )
-
-
-# 9. CLASS PEMBAYARAN TRANSFER
-class PembayaranTransfer(Pembayaran):
-    def __init__(self, id_pembayaran, reservasi, nama_bank):
-        super().__init__(id_pembayaran, reservasi)
-        self.__nama_bank = nama_bank
-
-    def proses_pembayaran(self, nominal):
-        if not isinstance(nominal, int) or nominal <= 0:
-            raise ValueError("Nominal pembayaran harus berupa bilangan bulat positif!")
-        if nominal != self._jumlah_pembayaran:
-            raise ValueError("Nominal transfer harus sesuai tagihan!")
-
-        self._status_pembayaran = "Lunas"
-
-        return "Transfer berhasil diproses!"
-
-    def get_info(self):
-        return (
-            super().get_info() +
-            f"\nMetode: Transfer\n"
-            f"Bank: {self.__nama_bank}"
-        )
 
 # 10. CLASS MANAJEMEN RESERVASI
 class ManajemenReservasi:
@@ -677,17 +681,15 @@ class ManajemenReservasi:
         id_pembayaran = f"P{self.__nomor_pembayaran:03d}"
 
         if metode == "Tunai":
-            pembayaran = PembayaranTunai(id_pembayaran, reservasi)
+            strategi = StrategiTunai()
 
         elif metode == "Transfer":
-            if not nama_bank.strip():
-                raise ValueError("Nama bank harus diisi!")
-
-            pembayaran = PembayaranTransfer(id_pembayaran, reservasi, nama_bank)
+            strategi = StrategiTransfer(nama_bank)
 
         else:
             raise ValueError("Metode pembayaran tidak valid!")
 
+        pembayaran = Pembayaran(id_pembayaran, reservasi, strategi)
         hasil = pembayaran.proses_pembayaran(nominal)
 
         self.__daftar_pembayaran.append(pembayaran)
