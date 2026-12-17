@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="K3iGrX8cxTBbmyoJRvb2">
-    <mxGraphModel dx="2785" dy="2228" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="3459" dy="2522" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -180,47 +180,52 @@
         <mxCell id="Sr8hEOnOSsnzWz5dqVBS-8" parent="Sr8hEOnOSsnzWz5dqVBS-5" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ get_id_reservasi()&lt;/div&gt;&lt;div&gt;+ get_tamu()&lt;/div&gt;&lt;div&gt;+ get_kamar()&lt;/div&gt;&lt;div&gt;+ get_check_in()&lt;/div&gt;&lt;div&gt;+ get_check_out()&lt;/div&gt;&lt;div&gt;+ get_status()&lt;/div&gt;&lt;div&gt;+ set_status(status_baru)&lt;/div&gt;&lt;div&gt;+ hitung_durasi()&lt;/div&gt;&lt;div&gt;+ hitung_total_harga()&lt;/div&gt;&lt;div&gt;+ get_info()&lt;/div&gt;" vertex="1">
           <mxGeometry height="153" width="230" y="127" as="geometry" />
         </mxCell>
-        <mxCell id="V_Jc04S4AT9pm4iGWnXQ-29" edge="1" parent="1" source="Sr8hEOnOSsnzWz5dqVBS-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;endArrow=none;endFill=0;startArrow=block;startFill=0;" target="Sr8hEOnOSsnzWz5dqVBS-17">
+        <mxCell id="V_Jc04S4AT9pm4iGWnXQ-29" edge="1" parent="1" source="Sr8hEOnOSsnzWz5dqVBS-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=0;startArrow=none;startFill=0;" target="strategy-payment-interface">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="V_Jc04S4AT9pm4iGWnXQ-30" edge="1" parent="1" source="Sr8hEOnOSsnzWz5dqVBS-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;endArrow=none;endFill=0;startArrow=block;startFill=0;" target="Sr8hEOnOSsnzWz5dqVBS-13">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="V_Jc04S4AT9pm4iGWnXQ-30" edge="1" parent="1" source="Sr8hEOnOSsnzWz5dqVBS-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=0;startArrow=none;startFill=0;" target="strategy-payment-interface">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-170" y="165" />
+              <mxPoint x="-170" y="-55" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="Sr8hEOnOSsnzWz5dqVBS-9" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&lt;i&gt;Pembayaran (Abstract)&lt;/i&gt;" vertex="1">
-          <mxGeometry height="190" width="220" x="-200" y="-358" as="geometry" />
+        <mxCell id="Sr8hEOnOSsnzWz5dqVBS-9" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Pembayaran" vertex="1">
+          <mxGeometry height="228" width="250" x="-250" y="-390" as="geometry" />
         </mxCell>
-        <mxCell id="Sr8hEOnOSsnzWz5dqVBS-10" parent="Sr8hEOnOSsnzWz5dqVBS-9" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;# id_pembayaran: str&lt;/div&gt;&lt;div&gt;# reservasi: Reservasi&lt;/div&gt;&lt;div&gt;# jumlah_pembayaran: int | float&lt;/div&gt;&lt;div&gt;# status_pembayaran: str&lt;/div&gt;" vertex="1">
-          <mxGeometry height="64" width="220" y="26" as="geometry" />
+        <mxCell id="Sr8hEOnOSsnzWz5dqVBS-10" parent="Sr8hEOnOSsnzWz5dqVBS-9" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;# id_pembayaran: str&lt;/div&gt;&lt;div&gt;#reservasi: Reservasi&lt;/div&gt;&lt;div&gt;#jumlah_pembayaran: int | float&lt;/div&gt;&lt;div&gt;#status_pembayaran: str&lt;/div&gt;&lt;div&gt;-_strategi: StrategiPembayaran&lt;/div&gt;&lt;div&gt;-__hasil: int | str | None&lt;/div&gt;" vertex="1">
+          <mxGeometry height="112" width="250" y="26" as="geometry" />
         </mxCell>
         <mxCell id="Sr8hEOnOSsnzWz5dqVBS-11" parent="Sr8hEOnOSsnzWz5dqVBS-9" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="8" width="220" y="90" as="geometry" />
+          <mxGeometry height="8" width="250" y="138" as="geometry" />
         </mxCell>
-        <mxCell id="Sr8hEOnOSsnzWz5dqVBS-12" parent="Sr8hEOnOSsnzWz5dqVBS-9" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ proses_pembayaran(nominal) {abstract}&lt;/div&gt;&lt;div&gt;+ get_reservasi()&lt;/div&gt;&lt;div&gt;+ get_status_pembayaran()&lt;/div&gt;&lt;div&gt;+ get_info()&lt;/div&gt;" vertex="1">
-          <mxGeometry height="92" width="220" y="98" as="geometry" />
+        <mxCell id="Sr8hEOnOSsnzWz5dqVBS-12" parent="Sr8hEOnOSsnzWz5dqVBS-9" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ proses_pembayaran(nominal)&lt;/div&gt;&lt;div&gt;+ get_reservasi()&lt;/div&gt;&lt;div&gt;+ get_status_pembayaran()&lt;/div&gt;&lt;div&gt;+ get_info()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="82" width="250" y="146" as="geometry" />
         </mxCell>
-        <mxCell id="Sr8hEOnOSsnzWz5dqVBS-13" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="PembayaranTunai" vertex="1">
-          <mxGeometry height="100" width="220" x="-190" y="-110" as="geometry" />
+        <mxCell id="Sr8hEOnOSsnzWz5dqVBS-13" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="StrategiTunai" vertex="1">
+          <mxGeometry height="90" width="250" x="-450" y="120" as="geometry" />
         </mxCell>
-        <mxCell id="Sr8hEOnOSsnzWz5dqVBS-14" parent="Sr8hEOnOSsnzWz5dqVBS-13" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- kembalian: int" vertex="1">
-          <mxGeometry height="24" width="220" y="26" as="geometry" />
+        <mxCell id="Sr8hEOnOSsnzWz5dqVBS-14" parent="Sr8hEOnOSsnzWz5dqVBS-13" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry width="250" y="26" as="geometry" />
         </mxCell>
         <mxCell id="Sr8hEOnOSsnzWz5dqVBS-15" parent="Sr8hEOnOSsnzWz5dqVBS-13" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="8" width="220" y="50" as="geometry" />
+          <mxGeometry height="8" width="250" y="26" as="geometry" />
         </mxCell>
-        <mxCell id="Sr8hEOnOSsnzWz5dqVBS-16" parent="Sr8hEOnOSsnzWz5dqVBS-13" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ proses_pembayaran(nominal)&lt;/div&gt;&lt;div&gt;+ get_info()&lt;/div&gt;" vertex="1">
-          <mxGeometry height="42" width="220" y="58" as="geometry" />
+        <mxCell id="Sr8hEOnOSsnzWz5dqVBS-16" parent="Sr8hEOnOSsnzWz5dqVBS-13" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ proses_pembayaran(jumlah_tagihan, nominal)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="56" width="250" y="34" as="geometry" />
         </mxCell>
-        <mxCell id="Sr8hEOnOSsnzWz5dqVBS-17" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="PembayaranTransfer" vertex="1">
-          <mxGeometry height="100" width="220" x="-450" y="-110" as="geometry" />
+        <mxCell id="Sr8hEOnOSsnzWz5dqVBS-17" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="StrategiTransfer" vertex="1">
+          <mxGeometry height="110" width="250" x="-150" y="120" as="geometry" />
         </mxCell>
-        <mxCell id="Sr8hEOnOSsnzWz5dqVBS-18" parent="Sr8hEOnOSsnzWz5dqVBS-17" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- nama_bank: str" vertex="1">
-          <mxGeometry height="24" width="220" y="26" as="geometry" />
+        <mxCell id="Sr8hEOnOSsnzWz5dqVBS-18" parent="Sr8hEOnOSsnzWz5dqVBS-17" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- __nama_bank: str" vertex="1">
+          <mxGeometry height="24" width="250" y="26" as="geometry" />
         </mxCell>
         <mxCell id="Sr8hEOnOSsnzWz5dqVBS-19" parent="Sr8hEOnOSsnzWz5dqVBS-17" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="8" width="220" y="50" as="geometry" />
+          <mxGeometry height="8" width="250" y="50" as="geometry" />
         </mxCell>
-        <mxCell id="Sr8hEOnOSsnzWz5dqVBS-20" parent="Sr8hEOnOSsnzWz5dqVBS-17" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ proses_pembayaran(nominal)&lt;/div&gt;&lt;div&gt;+ get_info()&lt;/div&gt;" vertex="1">
-          <mxGeometry height="42" width="220" y="58" as="geometry" />
+        <mxCell id="Sr8hEOnOSsnzWz5dqVBS-20" parent="Sr8hEOnOSsnzWz5dqVBS-17" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ proses_pembayaran(jumlah_tagihan, nominal)&lt;/div&gt;&lt;div&gt;+ get_nama_bank()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="52" width="250" y="58" as="geometry" />
         </mxCell>
         <mxCell id="V_Jc04S4AT9pm4iGWnXQ-14" edge="1" parent="1" source="Sr8hEOnOSsnzWz5dqVBS-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;fontSize=12;endArrow=classic;endFill=1;" target="Sr8hEOnOSsnzWz5dqVBS-1">
           <mxGeometry relative="1" as="geometry" />
@@ -368,6 +373,21 @@
         </mxCell>
         <mxCell id="p0sQ3va6vDGKga89GQkl-42" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="" vertex="1">
           <mxGeometry height="20" width="20" x="260" y="-116" as="geometry" />
+        </mxCell>
+        <mxCell id="strategy-payment-interface" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&lt;i&gt;StrategiPembayaran&lt;/i&gt;" vertex="1">
+          <mxGeometry height="90" width="250" x="-150" y="-100" as="geometry" />
+        </mxCell>
+        <mxCell id="strategy-payment-interface-attrs" parent="strategy-payment-interface" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="&amp;lt;&amp;lt;abstract&amp;gt;&amp;gt;" vertex="1">
+          <mxGeometry height="24" width="250" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="strategy-payment-interface-sep" parent="strategy-payment-interface" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="8" width="250" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="strategy-payment-interface-method" parent="strategy-payment-interface" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ proses_pembayaran(jumlah_tagihan, nominal)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="32" width="250" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="payment-uses-strategy" edge="1" parent="1" source="Sr8hEOnOSsnzWz5dqVBS-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=open;endFill=0;strokeWidth=1.5;labelBackgroundColor=#ffffff;" target="strategy-payment-interface" value="menggunakan">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
