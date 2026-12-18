@@ -4,18 +4,6 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="Fxans345Va54Tw0oGTJC-48" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="ManajemenKamar" vertex="1">
-          <mxGeometry height="180" width="340" x="680" y="100" as="geometry" />
-        </mxCell>
-        <mxCell id="Fxans345Va54Tw0oGTJC-49" parent="Fxans345Va54Tw0oGTJC-48" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- daftar_kamar: list" vertex="1">
-          <mxGeometry height="24" width="340" y="26" as="geometry" />
-        </mxCell>
-        <mxCell id="Fxans345Va54Tw0oGTJC-50" parent="Fxans345Va54Tw0oGTJC-48" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="8" width="340" y="50" as="geometry" />
-        </mxCell>
-        <mxCell id="Fxans345Va54Tw0oGTJC-51" parent="Fxans345Va54Tw0oGTJC-48" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;+ iter()&lt;/span&gt;&lt;/div&gt;&lt;div&gt;+ inisialisasi_kamar()&lt;/div&gt;&lt;div&gt;+ tambah_kamar(kamar_baru)&lt;/div&gt;&lt;div&gt;+ cari_kamar(nomor_dicari)&lt;/div&gt;&lt;div&gt;+ hapus_kamar(nomor_dihapus, manajemen_reservasi)&lt;/div&gt;&lt;div&gt;+ tampilkan_kamar()&lt;/div&gt;&lt;div&gt;+ ubah_status_kamar(nomor_diubah)&lt;/div&gt;" vertex="1">
-          <mxGeometry height="122" width="340" y="58" as="geometry" />
-        </mxCell>
         <mxCell id="tCdvY_0iQzuWNwp0lPGR-1" edge="1" parent="1" source="tCdvY_0iQzuWNwp0lPGR-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;fontSize=12;endArrow=none;endFill=0;startArrow=classic;startFill=1;" target="tCdvY_0iQzuWNwp0lPGR-40">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
@@ -38,7 +26,7 @@
         <mxCell id="tCdvY_0iQzuWNwp0lPGR-4" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Kamar" vertex="1">
           <mxGeometry height="200" width="220" x="445" y="450" as="geometry" />
         </mxCell>
-        <mxCell id="tCdvY_0iQzuWNwp0lPGR-5" parent="tCdvY_0iQzuWNwp0lPGR-4" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- nomor_kamar: str&lt;div&gt;- tipe_kamar: str&lt;/div&gt;&lt;div&gt;- harga_per_malam: int&lt;/div&gt;&lt;div&gt;- status: str&lt;/div&gt;" vertex="1">
+        <mxCell id="tCdvY_0iQzuWNwp0lPGR-5" parent="tCdvY_0iQzuWNwp0lPGR-4" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- nomor_kamar: str&lt;div&gt;- tipe_kamar: str&lt;/div&gt;&lt;div&gt;- harga_per_malam: int | float&lt;/div&gt;&lt;div&gt;- status: str&lt;/div&gt;" vertex="1">
           <mxGeometry height="64" width="220" y="26" as="geometry" />
         </mxCell>
         <mxCell id="tCdvY_0iQzuWNwp0lPGR-6" parent="tCdvY_0iQzuWNwp0lPGR-4" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
@@ -48,7 +36,7 @@
           <mxGeometry height="102" width="220" y="98" as="geometry" />
         </mxCell>
         <mxCell id="tCdvY_0iQzuWNwp0lPGR-8" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Tamu" vertex="1">
-          <mxGeometry height="190" width="250" x="80" y="460" as="geometry" />
+          <mxGeometry height="190" width="250" x="80" y="512" as="geometry" />
         </mxCell>
         <mxCell id="tCdvY_0iQzuWNwp0lPGR-9" parent="tCdvY_0iQzuWNwp0lPGR-8" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- id_tamu: str&lt;/div&gt;&lt;div&gt;- nama: str&lt;/div&gt;&lt;div&gt;- nomor_telepon: str&lt;/div&gt;" vertex="1">
           <mxGeometry height="54" width="250" y="26" as="geometry" />
@@ -120,7 +108,7 @@
         <mxCell id="tCdvY_0iQzuWNwp0lPGR-27" parent="tCdvY_0iQzuWNwp0lPGR-25" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
           <mxGeometry height="8" width="240" y="50" as="geometry" />
         </mxCell>
-        <mxCell id="tCdvY_0iQzuWNwp0lPGR-28" parent="tCdvY_0iQzuWNwp0lPGR-25" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;+ iter()&lt;/span&gt;&lt;/div&gt;&lt;div&gt;+ inisialisasi_kamar()&lt;/div&gt;&lt;div&gt;+ tambah_kamar(kamar_baru)&lt;/div&gt;&lt;div&gt;+ cari_kamar(nomor_dicari)&lt;/div&gt;&lt;div&gt;+ hapus_kamar(nomor_dihapus, manajemen_reservasi)&lt;/div&gt;&lt;div&gt;+ tampilkan_kamar()&lt;/div&gt;&lt;div&gt;+ ubah_status_kamar(nomor_diubah)&lt;/div&gt;" vertex="1">
+        <mxCell id="tCdvY_0iQzuWNwp0lPGR-28" parent="tCdvY_0iQzuWNwp0lPGR-25" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;+ __iter__()&lt;/span&gt;&lt;/div&gt;&lt;div&gt;+ inisialisasi_kamar()&lt;/div&gt;&lt;div&gt;+ tambah_kamar(kamar_baru)&lt;/div&gt;&lt;div&gt;+ cari_kamar(nomor_dicari)&lt;/div&gt;&lt;div&gt;+ hapus_kamar(nomor_dihapus, manajemen_reservasi)&lt;/div&gt;&lt;div&gt;+ tampilkan_kamar()&lt;/div&gt;&lt;div&gt;+ ubah_status_kamar(nomor_diubah)&lt;/div&gt;" vertex="1">
           <mxGeometry height="132" width="240" y="58" as="geometry" />
         </mxCell>
         <mxCell id="tCdvY_0iQzuWNwp0lPGR-29" edge="1" parent="1" source="tCdvY_0iQzuWNwp0lPGR-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;fontSize=12;endArrow=classic;endFill=1;" target="tCdvY_0iQzuWNwp0lPGR-8">
@@ -128,8 +116,8 @@
             <Array as="points">
               <mxPoint x="520" y="370" />
               <mxPoint x="410" y="370" />
-              <mxPoint x="410" y="440" />
-              <mxPoint x="205" y="440" />
+              <mxPoint x="410" y="492" />
+              <mxPoint x="205" y="492" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -177,27 +165,27 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="tCdvY_0iQzuWNwp0lPGR-39" connectable="0" parent="tCdvY_0iQzuWNwp0lPGR-37" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;" value="0..*" vertex="1">
+        <mxCell id="tCdvY_0iQzuWNwp0lPGR-39" connectable="0" parent="tCdvY_0iQzuWNwp0lPGR-37" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;" value="0..1" vertex="1">
           <mxGeometry relative="1" x="0.8205" y="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="tCdvY_0iQzuWNwp0lPGR-40" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Reservasi" vertex="1">
-          <mxGeometry height="360" width="230" x="110" y="60" as="geometry" />
+          <mxGeometry height="412" width="230" x="110" y="60" as="geometry" />
         </mxCell>
-        <mxCell id="tCdvY_0iQzuWNwp0lPGR-41" parent="tCdvY_0iQzuWNwp0lPGR-40" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- id_reservasi: str&lt;/div&gt;&lt;div&gt;- tamu: Tamu&lt;/div&gt;&lt;div&gt;- kamar: Kamar&lt;/div&gt;&lt;div&gt;- check_in: date&lt;/div&gt;&lt;div&gt;- check_out: date&lt;/div&gt;&lt;div&gt;- __status: StatusReservasi&lt;/div&gt;" vertex="1">
-          <mxGeometry height="93" width="230" y="26" as="geometry" />
+        <mxCell id="tCdvY_0iQzuWNwp0lPGR-41" parent="tCdvY_0iQzuWNwp0lPGR-40" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- id_reservasi: str&lt;/div&gt;&lt;div&gt;- tamu: Tamu&lt;/div&gt;&lt;div&gt;- kamar: Kamar&lt;/div&gt;&lt;div&gt;- check_in: date&lt;/div&gt;&lt;div&gt;- check_out: date&lt;/div&gt;&lt;div&gt;- status: StatusReservasi&lt;/div&gt;&lt;div&gt;- daftar_observer: list&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="230" y="26" as="geometry" />
         </mxCell>
         <mxCell id="tCdvY_0iQzuWNwp0lPGR-42" parent="tCdvY_0iQzuWNwp0lPGR-40" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="8" width="230" y="119" as="geometry" />
+          <mxGeometry height="8" width="230" y="136" as="geometry" />
         </mxCell>
-        <mxCell id="tCdvY_0iQzuWNwp0lPGR-43" parent="tCdvY_0iQzuWNwp0lPGR-40" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ get_id_reservasi()&lt;/div&gt;&lt;div&gt;+ get_tamu()&lt;/div&gt;&lt;div&gt;+ get_kamar()&lt;/div&gt;&lt;div&gt;+ get_check_in()&lt;/div&gt;&lt;div&gt;+ get_check_out()&lt;/div&gt;&lt;div&gt;+ get_status()&lt;/div&gt;&lt;div&gt;+ set_status(status_baru)&lt;/div&gt;&lt;div&gt;+ batalkan()&lt;/div&gt;&lt;div&gt;+ izinkan_check_in()&lt;/div&gt;&lt;div&gt;+ mulai_check_in()&lt;/div&gt;&lt;div&gt;+ izinkan_pembayaran()&lt;/div&gt;&lt;div&gt;+ selesaikan()&lt;/div&gt;&lt;div&gt;+ hitung_durasi()&lt;/div&gt;&lt;div&gt;+ hitung_total_harga()&lt;/div&gt;&lt;div&gt;+ get_info()&lt;/div&gt;" vertex="1">
-          <mxGeometry height="233" width="230" y="127" as="geometry" />
+        <mxCell id="tCdvY_0iQzuWNwp0lPGR-43" parent="tCdvY_0iQzuWNwp0lPGR-40" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ attach(observer)&lt;/div&gt;&lt;div&gt;+ detach(observer)&lt;/div&gt;&lt;div&gt;+ notify(status_lama)&lt;/div&gt;&lt;div&gt;+ get_id_reservasi()&lt;/div&gt;&lt;div&gt;+ get_tamu()&lt;/div&gt;&lt;div&gt;+ get_kamar()&lt;/div&gt;&lt;div&gt;+ get_check_in()&lt;/div&gt;&lt;div&gt;+ get_check_out()&lt;/div&gt;&lt;div&gt;+ get_status()&lt;/div&gt;&lt;div&gt;+ set_status(status_baru)&lt;/div&gt;&lt;div&gt;+ batalkan()&lt;/div&gt;&lt;div&gt;+ izinkan_check_in()&lt;/div&gt;&lt;div&gt;+ mulai_check_in()&lt;/div&gt;&lt;div&gt;+ izinkan_pembayaran()&lt;/div&gt;&lt;div&gt;+ selesaikan()&lt;/div&gt;&lt;div&gt;+ hitung_durasi()&lt;/div&gt;&lt;div&gt;+ hitung_total_harga()&lt;/div&gt;&lt;div&gt;+ get_info()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="268" width="230" y="144" as="geometry" />
         </mxCell>
         <mxCell id="tCdvY_0iQzuWNwp0lPGR-46" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Pembayaran" vertex="1">
           <mxGeometry height="228" width="250" x="-250" y="-390" as="geometry" />
         </mxCell>
-        <mxCell id="tCdvY_0iQzuWNwp0lPGR-47" parent="tCdvY_0iQzuWNwp0lPGR-46" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;# id_pembayaran: str&lt;/div&gt;&lt;div&gt;#reservasi: Reservasi&lt;/div&gt;&lt;div&gt;#jumlah_pembayaran: int | float&lt;/div&gt;&lt;div&gt;#status_pembayaran: str&lt;/div&gt;&lt;div&gt;-_strategi: StrategiPembayaran&lt;/div&gt;&lt;div&gt;-__hasil: int | str | None&lt;/div&gt;" vertex="1">
+        <mxCell id="tCdvY_0iQzuWNwp0lPGR-47" parent="tCdvY_0iQzuWNwp0lPGR-46" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;# id_pembayaran: str&lt;/div&gt;&lt;div&gt;#reservasi: Reservasi&lt;/div&gt;&lt;div&gt;#jumlah_pembayaran: int | float&lt;/div&gt;&lt;div&gt;#status_pembayaran: str&lt;/div&gt;&lt;div&gt;- strategi: StrategiPembayaran&lt;/div&gt;&lt;div&gt;- hasil: int | str | None&lt;/div&gt;" vertex="1">
           <mxGeometry height="112" width="250" y="26" as="geometry" />
         </mxCell>
         <mxCell id="tCdvY_0iQzuWNwp0lPGR-48" parent="tCdvY_0iQzuWNwp0lPGR-46" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
@@ -227,7 +215,7 @@
         <mxCell id="tCdvY_0iQzuWNwp0lPGR-54" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="StrategiTransfer" vertex="1">
           <mxGeometry height="110" width="250" x="-930" y="-220" as="geometry" />
         </mxCell>
-        <mxCell id="tCdvY_0iQzuWNwp0lPGR-55" parent="tCdvY_0iQzuWNwp0lPGR-54" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- __nama_bank: str" vertex="1">
+        <mxCell id="tCdvY_0iQzuWNwp0lPGR-55" parent="tCdvY_0iQzuWNwp0lPGR-54" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- nama_bank: str" vertex="1">
           <mxGeometry height="24" width="250" y="26" as="geometry" />
         </mxCell>
         <mxCell id="tCdvY_0iQzuWNwp0lPGR-56" parent="tCdvY_0iQzuWNwp0lPGR-54" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
@@ -266,16 +254,16 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="tCdvY_0iQzuWNwp0lPGR-65" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="ManajemenReservasi" vertex="1">
-          <mxGeometry height="358" width="460" x="290" y="-358" as="geometry" />
+          <mxGeometry height="398" width="460" x="290" y="-398" as="geometry" />
         </mxCell>
-        <mxCell id="tCdvY_0iQzuWNwp0lPGR-66" parent="tCdvY_0iQzuWNwp0lPGR-65" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- daftar_reservasi: list&lt;/div&gt;&lt;div&gt;- daftar_pembayaran: list&lt;/div&gt;&lt;div&gt;- nomor_reservasi: int&lt;/div&gt;&lt;div&gt;- nomor_pembayaran: int&lt;/div&gt;&lt;div&gt;- manajemen_kamar: ManajemenKamar&lt;/div&gt;&lt;div&gt;- manajemen_tamu: ManajemenTamu&lt;/div&gt;&lt;div&gt;- tanggal_sistem: date&lt;/div&gt;" vertex="1">
-          <mxGeometry height="114" width="460" y="26" as="geometry" />
+        <mxCell id="tCdvY_0iQzuWNwp0lPGR-66" parent="tCdvY_0iQzuWNwp0lPGR-65" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- daftar_reservasi: list&lt;/div&gt;&lt;div&gt;- daftar_pembayaran: list&lt;/div&gt;&lt;div&gt;- nomor_reservasi: int&lt;/div&gt;&lt;div&gt;- nomor_pembayaran: int&lt;/div&gt;&lt;div&gt;- manajemen_kamar: ManajemenKamar&lt;/div&gt;&lt;div&gt;- manajemen_tamu: ManajemenTamu&lt;/div&gt;&lt;div&gt;- tanggal_sistem: date&lt;/div&gt;&lt;div&gt;- kamar_observer: KamarObserver&lt;/div&gt;&lt;div&gt;- riwayat_aktivitas: RiwayatAktivitas&lt;/div&gt;" vertex="1">
+          <mxGeometry height="139" width="460" y="26" as="geometry" />
         </mxCell>
         <mxCell id="tCdvY_0iQzuWNwp0lPGR-67" parent="tCdvY_0iQzuWNwp0lPGR-65" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="8" width="460" y="140" as="geometry" />
+          <mxGeometry height="8" width="460" y="165" as="geometry" />
         </mxCell>
-        <mxCell id="tCdvY_0iQzuWNwp0lPGR-68" parent="tCdvY_0iQzuWNwp0lPGR-65" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ get_tanggal_sistem()&lt;/div&gt;&lt;div&gt;+ set_tanggal_sistem(tanggal_baru)&lt;/div&gt;&lt;div&gt;+ cari_reservasi(id_dicari)&lt;/div&gt;&lt;div&gt;+ kamar_punya_reservasi_aktif(nomor_kamar)&lt;/div&gt;&lt;div&gt;+ tamu_punya_reservasi_aktif(id_tamu)&lt;/div&gt;&lt;div&gt;+ cek_ketersediaan_kamar(nomor_kamar, check_in, check_out)&lt;/div&gt;&lt;div&gt;+ tambah_reservasi(id_tamu, nomor_kamar, tanggal_check_in, tanggal_check_out)&lt;/div&gt;&lt;div&gt;+ batalkan_reservasi(id_reservasi)&lt;/div&gt;&lt;div&gt;+ check_in(id_reservasi)&lt;/div&gt;&lt;div&gt;+ bayar_reservasi(id_reservasi, metode, nominal, nama_bank=&quot;&quot;)&lt;/div&gt;&lt;div&gt;+ check_out(id_reservasi)&lt;/div&gt;&lt;div&gt;+ tampilkan_reservasi()&lt;/div&gt;&lt;div&gt;+ tampilkan_pembayaran()&lt;/div&gt;&lt;div&gt;+ generator_reservasi()&lt;/div&gt;" vertex="1">
-          <mxGeometry height="210" width="460" y="148" as="geometry" />
+        <mxCell id="tCdvY_0iQzuWNwp0lPGR-68" parent="tCdvY_0iQzuWNwp0lPGR-65" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ get_tanggal_sistem()&lt;/div&gt;&lt;div&gt;+ set_tanggal_sistem(tanggal_baru)&lt;/div&gt;&lt;div&gt;+ cari_reservasi(id_dicari)&lt;/div&gt;&lt;div&gt;+ kamar_punya_reservasi_aktif(nomor_kamar)&lt;/div&gt;&lt;div&gt;+ tamu_punya_reservasi_aktif(id_tamu)&lt;/div&gt;&lt;div&gt;+ cek_ketersediaan_kamar(nomor_kamar, check_in, check_out)&lt;/div&gt;&lt;div&gt;+ tambah_reservasi(id_tamu, nomor_kamar, tanggal_check_in, tanggal_check_out)&lt;/div&gt;&lt;div&gt;+ batalkan_reservasi(id_reservasi)&lt;/div&gt;&lt;div&gt;+ check_in(id_reservasi)&lt;/div&gt;&lt;div&gt;+ bayar_reservasi(id_reservasi, metode, nominal, nama_bank=&quot;&quot;)&lt;/div&gt;&lt;div&gt;+ check_out(id_reservasi)&lt;/div&gt;&lt;div&gt;+ tampilkan_reservasi()&lt;/div&gt;&lt;div&gt;+ tampilkan_pembayaran()&lt;/div&gt;&lt;div&gt;+ tampilkan_riwayat_aktivitas()&lt;/div&gt;&lt;div&gt;+ generator_reservasi()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="225" width="460" y="173" as="geometry" />
         </mxCell>
         <mxCell id="tCdvY_0iQzuWNwp0lPGR-69" edge="1" parent="1" source="tCdvY_0iQzuWNwp0lPGR-94" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;fontSize=12;" target="tCdvY_0iQzuWNwp0lPGR-46">
           <mxGeometry relative="1" as="geometry">
@@ -290,7 +278,7 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="tCdvY_0iQzuWNwp0lPGR-71" edge="1" parent="1" source="tCdvY_0iQzuWNwp0lPGR-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.017;entryY=0.566;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;fontSize=12;endArrow=none;endFill=0;startArrow=classic;startFill=1;" target="tCdvY_0iQzuWNwp0lPGR-43">
+        <mxCell id="tCdvY_0iQzuWNwp0lPGR-71" edge="1" parent="1" source="tCdvY_0iQzuWNwp0lPGR-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.017;entryY=0.429;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;fontSize=12;endArrow=none;endFill=0;startArrow=classic;startFill=1;" target="tCdvY_0iQzuWNwp0lPGR-43">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="tCdvY_0iQzuWNwp0lPGR-72" connectable="0" parent="tCdvY_0iQzuWNwp0lPGR-71" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;" value="1" vertex="1">
@@ -368,7 +356,7 @@
         <mxCell id="tCdvY_0iQzuWNwp0lPGR-91" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="" vertex="1">
           <mxGeometry height="20" width="20" x="390" y="20" as="geometry" />
         </mxCell>
-        <mxCell id="tCdvY_0iQzuWNwp0lPGR-92" edge="1" parent="1" source="tCdvY_0iQzuWNwp0lPGR-68" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;fontSize=12;" target="tCdvY_0iQzuWNwp0lPGR-94" value="">
+        <mxCell id="tCdvY_0iQzuWNwp0lPGR-92" edge="1" parent="1" source="tCdvY_0iQzuWNwp0lPGR-68" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5333;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;fontSize=12;" target="tCdvY_0iQzuWNwp0lPGR-94" value="">
           <mxGeometry relative="1" as="geometry">
             <Array as="points" />
             <mxPoint x="290" y="-105" as="sourcePoint" />
@@ -400,7 +388,7 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="sYRnT4jOHOkkn9epCvaU-1" connectable="0" parent="tCdvY_0iQzuWNwp0lPGR-99" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;labelBackgroundColor=#ffffff;" value="0....*" vertex="1">
+        <mxCell id="sYRnT4jOHOkkn9epCvaU-1" connectable="0" parent="tCdvY_0iQzuWNwp0lPGR-99" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;labelBackgroundColor=#ffffff;" value="0..*" vertex="1">
           <mxGeometry relative="1" x="0.0657" as="geometry">
             <mxPoint x="39" y="-14" as="offset" />
           </mxGeometry>
@@ -470,7 +458,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="eMJ_jSXxv8X9ENvjgFE1-29" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="StatusDipesan" vertex="1">
+        <mxCell id="eMJ_jSXxv8X9ENvjgFE1-29" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="StatusSelesai" vertex="1">
           <mxGeometry height="60" width="210" x="-770" y="320" as="geometry" />
         </mxCell>
         <mxCell id="eMJ_jSXxv8X9ENvjgFE1-30" parent="eMJ_jSXxv8X9ENvjgFE1-29" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ nama: str" vertex="1">
@@ -487,7 +475,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="eMJ_jSXxv8X9ENvjgFE1-33" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="StatusDipesan" vertex="1">
+        <mxCell id="eMJ_jSXxv8X9ENvjgFE1-33" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="StatusDibatalkan" vertex="1">
           <mxGeometry height="60" width="210" x="-770" y="420" as="geometry" />
         </mxCell>
         <mxCell id="eMJ_jSXxv8X9ENvjgFE1-34" parent="eMJ_jSXxv8X9ENvjgFE1-33" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ nama: str" vertex="1">
@@ -496,17 +484,137 @@
         <mxCell id="eMJ_jSXxv8X9ENvjgFE1-35" parent="eMJ_jSXxv8X9ENvjgFE1-33" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
           <mxGeometry height="8" width="210" y="52" as="geometry" />
         </mxCell>
-        <mxCell id="eMJ_jSXxv8X9ENvjgFE1-41" edge="1" parent="1" source="eMJ_jSXxv8X9ENvjgFE1-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.015;entryY=0.377;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;fontSize=12;" target="tCdvY_0iQzuWNwp0lPGR-43">
+        <mxCell id="eMJ_jSXxv8X9ENvjgFE1-41" edge="1" parent="1" source="tCdvY_0iQzuWNwp0lPGR-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.015;exitY=0.265;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitPerimeter=0;defaultLabelBackgroundColor=page;fontSize=12;" target="eMJ_jSXxv8X9ENvjgFE1-4">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="eMJ_jSXxv8X9ENvjgFE1-43" connectable="0" parent="eMJ_jSXxv8X9ENvjgFE1-41" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;fontSize=12;" value="1" vertex="1">
-          <mxGeometry relative="1" x="-0.6842" as="geometry">
+          <mxGeometry relative="1" x="0.6842" as="geometry">
             <mxPoint x="-1" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="eMJ_jSXxv8X9ENvjgFE1-46" connectable="0" parent="eMJ_jSXxv8X9ENvjgFE1-41" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;fontSize=12;" value="1" vertex="1">
-          <mxGeometry relative="1" x="0.5035" y="-2" as="geometry">
+          <mxGeometry relative="1" x="-0.5035" y="-2" as="geometry">
             <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="obs-base" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-weight:normal&quot;&gt;«abstract»&lt;/span&gt;&lt;br&gt;&lt;i&gt;ObserverReservasi&lt;/i&gt;" vertex="1">
+          <mxGeometry height="79" width="290" x="-220" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="obs-base-a" parent="obs-base" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="8" width="290" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="obs-base-l" parent="obs-base" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="290" y="48" as="geometry" />
+        </mxCell>
+        <mxCell id="obs-base-m" parent="obs-base" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;i&gt;+ update(reservasi, status_lama, status_baru)&lt;/i&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="23" width="290" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="obs-kamar" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="KamarObserver" vertex="1">
+          <mxGeometry height="65" width="290" x="410" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="obs-kamar-a" parent="obs-kamar" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="8" width="290" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="obs-kamar-l" parent="obs-kamar" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="290" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="obs-kamar-m" parent="obs-kamar" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ update(reservasi, status_lama, status_baru)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="23" width="290" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="obs-riwayat" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="RiwayatAktivitas" vertex="1">
+          <mxGeometry height="110" width="290" x="1000" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="obs-riwayat-a" parent="obs-riwayat" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- manajemen_reservasi: ManajemenReservasi&lt;/div&gt;&lt;div&gt;- daftar_riwayat: list&lt;/div&gt;" vertex="1">
+          <mxGeometry height="38" width="290" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="obs-riwayat-l" parent="obs-riwayat" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="8" width="290" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="obs-riwayat-m" parent="obs-riwayat" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ update(reservasi, status_lama, status_baru)&lt;/div&gt;&lt;div&gt;+ tampilkan_riwayat()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="38" width="290" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="obs-rel-1" edge="1" parent="1" source="tCdvY_0iQzuWNwp0lPGR-40" target="obs-base" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=12;startArrow=diamondThin;startFill=0;startSize=18;endArrow=open;endFill=0;exitX=0;exitY=0.5752;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-75" y="297" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="obs-rel-1-0" connectable="0" parent="obs-rel-1" vertex="1" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;labelBackgroundColor=none;">
+          <mxGeometry relative="1" x="-1" as="geometry">
+            <mxPoint x="-38" y="12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="obs-rel-1-1" connectable="0" parent="obs-rel-1" vertex="1" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;labelBackgroundColor=none;">
+          <mxGeometry relative="1" x="1" as="geometry">
+            <mxPoint x="20" y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="obs-rel-2" edge="1" parent="1" source="obs-kamar" target="obs-base" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=12;endArrow=block;endFill=0;endSize=10;exitX=0;exitY=0.4923;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.4051;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="obs-rel-3" edge="1" parent="1" source="obs-riwayat" target="obs-base" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=12;endArrow=block;endFill=0;endSize=10;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1145" y="940" />
+              <mxPoint x="-75" y="940" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="obs-rel-4" edge="1" parent="1" source="obs-kamar" target="tCdvY_0iQzuWNwp0lPGR-4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=12;dashed=1;endArrow=open;endFill=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="obs-rel-5" edge="1" parent="1" source="tCdvY_0iQzuWNwp0lPGR-65" target="obs-kamar" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=12;endArrow=open;endFill=0;exitX=1;exitY=0.9246;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.8276;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1450" y="-30" />
+              <mxPoint x="1450" y="740" />
+              <mxPoint x="650" y="740" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="obs-rel-5-0" connectable="0" parent="obs-rel-5" vertex="1" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;labelBackgroundColor=none;">
+          <mxGeometry relative="1" x="-1" as="geometry">
+            <mxPoint x="14" y="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="obs-rel-5-1" connectable="0" parent="obs-rel-5" vertex="1" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;labelBackgroundColor=none;">
+          <mxGeometry relative="1" x="1" as="geometry">
+            <mxPoint x="12" y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="obs-rel-6" edge="1" parent="1" source="tCdvY_0iQzuWNwp0lPGR-65" target="obs-riwayat" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=12;endArrow=open;endFill=0;startArrow=open;startFill=0;exitX=1;exitY=0.8618;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1480" y="-55" />
+              <mxPoint x="1480" y="835" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="obs-rel-6-0" connectable="0" parent="obs-rel-6" vertex="1" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;labelBackgroundColor=none;">
+          <mxGeometry relative="1" x="-1" as="geometry">
+            <mxPoint x="14" y="12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="obs-rel-6-1" connectable="0" parent="obs-rel-6" vertex="1" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;labelBackgroundColor=none;">
+          <mxGeometry relative="1" x="1" as="geometry">
+            <mxPoint x="16" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dep-kamar-error" edge="1" parent="1" source="tCdvY_0iQzuWNwp0lPGR-65" target="tCdvY_0iQzuWNwp0lPGR-79" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.7965;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.2051;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1060" y="-81" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dep-tamu-error" edge="1" parent="1" source="tCdvY_0iQzuWNwp0lPGR-65" target="tCdvY_0iQzuWNwp0lPGR-82" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.8291;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.2564;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1290" y="-68" />
+            </Array>
           </mxGeometry>
         </mxCell>
       </root>
