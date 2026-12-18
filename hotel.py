@@ -500,16 +500,16 @@ class Pembayaran:
 
     def get_info(self):
         info = (
-            f"ID Pembayaran: {self._id_pembayaran}\\n"
-            f"ID Reservasi: {self._reservasi.get_id_reservasi()}\\n"
-            f"Jumlah Tagihan: Rp{self._jumlah_pembayaran}\\n"
+            f"ID Pembayaran: {self._id_pembayaran}\n"
+            f"ID Reservasi: {self._reservasi.get_id_reservasi()}\n"
+            f"Jumlah Tagihan: Rp{self._jumlah_pembayaran}\n"
             f"Status Pembayaran: {self._status_pembayaran}"
         )
 
         if isinstance(self.__strategi, StrategiTunai):
-            info += f"\\nMetode: Tunai\\nKembalian: Rp{self.__hasil}"
+            info += f"\nMetode: Tunai\nKembalian: Rp{self.__hasil}"
         elif isinstance(self.__strategi, StrategiTransfer):
-            info += f"\\nMetode: Transfer\\nBank: {self.__strategi.get_nama_bank()}"
+            info += f"\nMetode: Transfer\nBank: {self.__strategi.get_nama_bank()}"
 
         return info
 
